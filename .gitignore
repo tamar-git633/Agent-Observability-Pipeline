@@ -1,0 +1,8 @@
+.cache/
+__pycache__/
+*.pyc
+.env
+
+# exercise downloads and submission zips
+lesson-03-agent-observability.zip
+lesson-03-submission.zip
